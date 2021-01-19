@@ -40,7 +40,7 @@ PRECIO
 USD $199,00
 
 ## WINDOWS 10 PRO
-
+![](https://store.youwebmail.com/wp-content/uploads/sites/2/2020/01/windows-10-pro.jpg)
 MENÚ INICIO E ICONOS DINÁMICOS
 Sí
 
